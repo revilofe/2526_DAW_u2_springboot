@@ -1,6 +1,19 @@
+# PRACTICA:
+
+- [Enunciado de la práctica](/PRACTICA.md)
+- [Documentación de la práctica](/DESPLIEGUE.md)
+
+**He conseguido hacer todo lo que se pide**.
+Lo único que no he podido completar es la tarea opcional de incrementar la version del tag en docker hub (lo he intentado, pero no he podido por tiempo)
+
+---
+
+# DESCRIPCIÓN DEL REPOSITORIO:
+
 # 📋 Aplicación CRUD de Usuarios con Spring Boot y Docker
 
 Aplicación web educativa que demuestra cómo desarrollar y desplegar una aplicación Spring Boot utilizando Docker. Este proyecto está diseñado para el módulo de "Despliegue de Aplicaciones Web".
+
 
 ## 📑 Tabla de Contenidos
 
