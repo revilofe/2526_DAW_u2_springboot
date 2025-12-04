@@ -9,6 +9,7 @@ Aplicación web educativa que demuestra cómo desarrollar y desplegar una aplica
 - [Requisitos Previos](#requisitos-previos)
 - [Desarrollo de la Aplicación CRUD](#desarrollo-de-la-aplicación-crud)
 - [Documentación de Dockerización y Despliegue](#documentación-de-dockerización-y-despliegue)
+- [CI/CD con GitHub Actions](src/Despliegue.md) 🆕
 - [Uso de la Aplicación](#uso-de-la-aplicación)
 - [API REST](#api-rest)
 - [Estructura del Proyecto](#estructura-del-proyecto)
