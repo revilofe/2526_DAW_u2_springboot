@@ -1,3 +1,4 @@
+# Alejandro bravo calderón
 # 📋 Aplicación CRUD de Usuarios con Spring Boot y Docker
 
 Aplicación web educativa que demuestra cómo desarrollar y desplegar una aplicación Spring Boot utilizando Docker. Este proyecto está diseñado para el módulo de "Despliegue de Aplicaciones Web".
@@ -12,6 +13,8 @@ Aplicación web educativa que demuestra cómo desarrollar y desplegar una aplica
 - [Uso de la Aplicación](#uso-de-la-aplicación)
 - [API REST](#api-rest)
 - [Estructura del Proyecto](#estructura-del-proyecto)
+ 
+
 
 ## ✨ Características
 
@@ -799,3 +802,49 @@ Desarrollado para el módulo de **Despliegue de Aplicaciones Web**.
 ---
 
 **¡Feliz aprendizaje! 🚀**
+
+
+
+# Actividad
+
+## Para construir la imágen:
+docker build -t kruhale/springboot .
+
+## Para subirla a docker hub:
+docker push kruhale/springboot
+
+## Github action
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L1-L47
+
+### Este github action se divide en varias partes:
+El chequeo del repositorio:
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L17-L18
+
+
+### El login en docker hub:
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L20-L24
+
+### La extracción de datos 
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L26-L30
+
+### La construcción y subida de la imágen:
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L32-L40
+
+
+### Generación de artefacto:
+https://github.com/Alejandro-Bravo2/2526_DAW_u2_springboot/blob/98f2de00dabfc6b36e5f48953d083d2bce5cdddf/.github/workflows/docker-image.yml#L42-L47
+
+# Enlace a la imágen del docker hub:
+https://hub.docker.com/r/kruhale/springboot
+
+# He tenido que crear 2 secret keys en el github que eso sirve para que el action funcione cuando hagas push. SIN ESO NO FUNCIONAA
+
+# Capturas:
+![img.png](img.png)
+
+
+![img_1.png](img_1.png)
+
+# He hecho
+He hecho todo
+![img_2.png](img_2.png)
